@@ -1,0 +1,5 @@
+{
+  "test": { "url": "https://test.example.com/zh", "username": "", "password": "" },
+  "staging": { "url": "https://staging.example.com/zh", "username": "", "password": "" },
+  "production": { "url": "https://pepperstone.com/zh", "username": "", "password": "" }
+}
